@@ -1,50 +1,45 @@
 # Alex Marsh
 
-### Analytics & Marketing Science Leader | Building Scalable Decision Systems
+### VP, AI & Analytics | Marketing Measurement, MMM & Applied AI Systems
 
-I lead analytics initiatives that turn messy, high-volume marketing data into **decision-ready systems**. My work sits at the intersection of **marketing measurement, data engineering, and applied AI**—with a strong bias toward things that actually ship and get used.
+I lead the AI & Analytics department at GainShare Performance Marketing, where I build the systems that turn messy, high-volume marketing data into decisions executives can defend. My work sits at the intersection of **marketing measurement, data engineering, and applied AI** — with a strong bias toward things that actually ship and get used.
 
-I care deeply about:
-- Making complex models *operational*
-- Designing analytics platforms that scale across clients and use cases
-- Reducing analyst toil through automation, standardization, and AI
-- Translating technical rigor into executive-level clarity
+Day to day that means I'm both the executive accountable for the roadmap and the engineer who wrote the core of our shared measurement engine. I think that's the job now: leaders who can still build.
 
 ---
 
-## What I’m Working On
+## What I'm Building
 
-- 📊 **Marketing Mix Modeling (MMM) at scale**  
-  Multi-KPI models, configurable Adstock/response curves, and scenario planning designed for real-world planning workflows.
+- 📊 **A shared MMM engine, treated like a product**
+  A versioned marketing mix modeling engine (PyMC-Marketing / Bayesian) that client teams pin to exact releases — engine owns the mechanisms, each client owns its numbers. Rebuilt from one-off models into governed, reusable infrastructure.
 
-- 🧠 **AI-augmented analytics pipelines**  
-  Agentic systems embedded in ETL to clean data, detect anomalies, summarize performance, and assist analysts—not replace them.
+- 🔌 **Governed AI access to analytics (MCP)**
+  Designing and building Model Context Protocol servers that let AI assistants query governed metrics — semantic-layer definitions, per-client access control, skills shipped with the server so the AI uses the data correctly.
 
-- ⚙️ **Modern analytics architecture**  
-  BigQuery + GCP pipelines optimized for incremental loads, performance, and long-term maintainability—no Tableau gymnastics required.
+- 🧠 **Per-client knowledge bases for AI assistants**
+  Curated, versioned knowledge repos (one per client, git as the tenant boundary) that give AI assistants durable, citable context — with human ratification workflows, not free-running agents.
 
-- 📈 **Measurement education for exec teams**  
-  Helping leaders understand attribution, causality, and forecasting without buzzwords or false precision.
+- 🤖 **Agentic analytics workflows**
+  AI agents embedded in real pipelines — reconciliation, anomaly detection, performance summarization — with human-in-the-loop approval where the stakes warrant it. Assist analysts, don't replace them.
+
+---
+
+## Selected Public Work
+
+- **[media-reconciliation](https://github.com/alexmarsh92/media-reconciliation)** — AI-assisted media reconciliation for agencies: matches insertion orders, invoices, and delivery reports; flags the exceptions a human actually needs to see.
+- **[bfs-data-automation](https://github.com/alexmarsh92/bfs-data-automation)** — Automated pipeline watching U.S. Census Business Formation Statistics releases, syncing to Sheets and triggering downstream warehouse loads. Small, boring, runs itself — my favorite kind of system.
+
+*(Most of my production work lives in private and client repos; the patterns above are the public-safe version.)*
 
 ---
 
 ## Tech I Use (and Care About)
 
-**Data & Analytics**
-- BigQuery, SQL, Tableau
-- Google Cloud Dataprep / Dataflow
-- Incremental ETL & large-scale data modeling
+**Modeling & Measurement** — PyMC / PyMC-Marketing, Bayesian MMM, incrementality testing, forecasting, Adstock & saturation modeling
 
-**Modeling & Measurement**
-- Marketing Mix Modeling (MMM)
-- Adstock & saturation curves
-- Attribution systems (UTM, GA4 MTA, DSP-based)
-- Forecasting & experimentation frameworks
+**Data Platform** — BigQuery, dbt, SQL, Python, GCP; incremental ETL and large-scale data modeling
 
-**AI & Automation**
-- LLM-powered agents for data cleaning and analysis
-- Structured prompt systems
-- AI-assisted ETL and reporting workflows
+**AI & Agents** — MCP (Model Context Protocol), LLM agents in production workflows, semantic layers as the contract between AI and data, evals and human-in-the-loop design
 
 ---
 
@@ -52,29 +47,14 @@ I care deeply about:
 
 - **Accuracy > novelty**
 - **Systems > dashboards**
-- **Clarity beats complexity**
-- **If it can’t scale, it doesn’t count**
+- **Governed truth > fast answers** — a number nobody can trace is worse than no number
+- **Composability wins** — small pieces that combine cleanly beat monoliths, in code and in org design
+- **If it can't scale, it doesn't count**
 
-I’m especially interested in problems where *data quality, modeling assumptions, and organizational reality collide*—because that’s where analytics actually matters.
-
----
-
-## Currently Exploring
-
-- AI-driven creative attribute analysis  
-- Automated MMM refresh & monitoring
-- Forecast-based KPI governance
-- Scenario planning interfaces that non-analysts can trust
+I'm especially interested in problems where *data quality, modeling assumptions, and organizational reality collide* — because that's where analytics actually matters.
 
 ---
 
-## Let’s Connect
+## Let's Connect
 
-If you’re working on:
-- Marketing measurement at scale
-- Analytics platform design
-- AI in real production workflows  
-- Turning models into decisions
-
-…I’m always happy to compare notes.
-
+Working on marketing measurement at scale, analytics platform design, AI in real production workflows, or turning models into decisions? I'm always happy to compare notes.
