@@ -58,3 +58,5 @@ I'm especially interested in problems where *data quality, modeling assumptions,
 ## Let's Connect
 
 Working on marketing measurement at scale, analytics platform design, AI in real production workflows, or turning models into decisions? I'm always happy to compare notes.
+
+**X:** [@AlexMarsh92](https://x.com/AlexMarsh92)
